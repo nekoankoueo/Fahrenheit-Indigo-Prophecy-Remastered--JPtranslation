@@ -2,4 +2,4 @@ zipファイルを解凍したら中にあるd3d9.dll と fahrenheit_jp.txtを�
 
 例 "D:\SteamLibrary\steamapps\common\Kelvin"
 
-ゲームを起動したらoption→languages→をenglishを選択してください
+ゲームを起動したらoption→languages→englishを選択してください
